@@ -14,8 +14,8 @@ To implement a program that tracks the first unique (non-repeating) number in a 
 ```
 /*
 Program to tracks the first unique (non-repeating) number in a stream of integers using a LinkedHashMap.
-Developed by: Rithika K
-RegisterNumber: 212224230230
+Developed by: Keerthan D
+RegisterNumber: 212224240075
 */
 ```
 ```

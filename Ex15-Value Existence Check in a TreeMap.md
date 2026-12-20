@@ -7,7 +7,7 @@ To write a Java program that checks whether a given value exists in a TreeMap.
 1. Start the program.
 2. Create an empty TreeMap<Integer, String> named map.
 3. Read an integer.
-4. Repeat the following steps for i = 0 to n–1.
+4. Repeat the following steps for i = 0 to nâ€“1.
 5. Read a string.
 6. Check whether the value exists in the TreeMap by print.
 7.  Stop the program.
@@ -16,8 +16,8 @@ To write a Java program that checks whether a given value exists in a TreeMap.
 ```
 /*
 Program to checks whether a given value exists in a TreeMap.
-Developed by: Rithika K
-RegisterNumber: 212224230230
+Developed by: Keerthan D
+RegisterNumber: 212224240075
 */
 ```
 ```
